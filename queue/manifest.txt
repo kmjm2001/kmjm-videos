@@ -9,3 +9,4 @@ kmjm-ai-part-04-memory
 kmjm-ai-part-05-attention
 kmjm-ai-part-06-training
 kmjm-ai-part-07-chip-factory
+kmjm-ncm-v3-promo
