@@ -1,6 +1,0 @@
-Follow the Prompt 4/10: Why AI Chips Are Starving for Memory
-Your AI chatbot's chip can do the math. Feeding it the data is the hard part.
-Right beside the GPU stand tiny towers of high bandwidth memory: twelve chips stacked like pancakes. One Samsung HBM4 stack moves up to 3.3 terabytes every second, yet over 20 years computing power grew about 60,000x while memory speed grew only about 100x. Engineers call that gap the memory wall.
-Part 4 of 10: tomorrow, the numbers finally meet the model, and its big trick is called attention.
-Before today, did you think the chip or the memory was the slow part? 👇
-#ai #howaiworks #tech #science #kmjmexplains #shorts #gpu #memory

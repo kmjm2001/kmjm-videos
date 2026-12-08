@@ -1,6 +1,0 @@
-Follow the Prompt 6/10: How AI Learned Everything It Knows
-Before an AI can answer "Why is the sky blue?", it has to learn. Here's how.
-It starts as billions of random dials, guesses the next word over trillions of words, and gets nudged every time it's wrong. Meta's Llama 3.1 ended up with 405 billion of those dials, trained on about 15 trillion tokens with 16,000+ GPUs.
-Part 6 of 10: tomorrow, the factory that builds the chips.
-If you could train an AI on just one book, which one would you pick?
-#ai #howaiworks #tech #science #kmjmexplains #shorts #machinelearning #llm

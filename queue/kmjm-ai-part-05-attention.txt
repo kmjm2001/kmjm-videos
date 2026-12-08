@@ -1,7 +1,0 @@
-Follow the Prompt 5/10: The 2017 Paper That Put the T in GPT
-Is "bank" about money or a river? Your AI chatbot has to work that out for every single word.
-The trick is called attention: every word gives every other word a score, all at the same time. It comes from the paper "Attention Is All You Need", posted on 12 June 2017 by eight authors, and it gave us the transformer, the T in GPT.
-The catch: it's scores multiplied and added up, not a mind paying attention. And double the words means four times the scores.
-Part 5 of 10: tomorrow, a flashback: who taught the model anything?
-Which word confuses you most without context? 👇
-#ai #howaiworks #tech #science #kmjmexplains #shorts #transformer #chatgpt
