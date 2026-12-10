@@ -1,0 +1,6 @@
+Follow the Prompt 9/10: Why AI Confidently Makes Things Up
+Why does a chatbot sometimes say something that sounds perfect and is simply wrong?
+A September 2025 study from OpenAI researchers says training and tests reward guessing over admitting "I don't know". On one quiz, an older model almost never held back and got 75% wrong; a newer one held back on about half and was wrong 26% of the time. Likely is not the same as true.
+Part 9 of 10: tomorrow, the final stop: how hard the building worked to answer, and the power bill.
+Have you ever caught a chatbot making something up?
+#ai #howaiworks #tech #science #kmjmexplains #shorts #chatgpt #hallucination

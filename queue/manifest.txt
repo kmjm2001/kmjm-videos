@@ -10,3 +10,4 @@ kmjm-ai-part-05-attention
 kmjm-ai-part-06-training
 kmjm-ai-part-07-chip-factory
 kmjm-ai-part-08-one-word-at-a-time
+kmjm-ai-part-09-hallucination
