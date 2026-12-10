@@ -11,3 +11,4 @@ kmjm-ai-part-06-training
 kmjm-ai-part-07-chip-factory
 kmjm-ai-part-08-one-word-at-a-time
 kmjm-ai-part-09-hallucination
+kmjm-ai-part-10-the-bill
