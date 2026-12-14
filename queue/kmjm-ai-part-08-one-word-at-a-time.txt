@@ -1,6 +1,0 @@
-Follow the Prompt 8/10: AI Writes Your Answer One Word at a Time
-Your chatbot never writes the whole answer at once. It guesses one token, adds it, and goes again.
-For every single word, Meta's Llama 3 scores a menu of 128,000 tokens, then picks one, sometimes not even the top one. That's why the same question can get two different answers.
-Part 8 of 10: tomorrow, why it sometimes picks a word that sounds right and is wrong.
-Have you ever asked a chatbot the same thing twice and got two different answers?
-#ai #howaiworks #tech #science #kmjmexplains #shorts #chatgpt #llm
