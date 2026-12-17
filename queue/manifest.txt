@@ -19,3 +19,4 @@ kmjm-wrapping-paper
 kmjm-airplane-food
 kmjm-tickle-yourself
 kmjm-wifi-name
+kmjm-microwave-chocolate
