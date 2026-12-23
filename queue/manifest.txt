@@ -36,3 +36,4 @@ kmjm-sun-sneeze
 kmjm-tin-foil
 kmjm-keypad-upside-down
 kmjm-brain-freeze
+kmjm-turkey-sleepy
