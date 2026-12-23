@@ -35,3 +35,4 @@ kmjm-coin-ridges
 kmjm-sun-sneeze
 kmjm-tin-foil
 kmjm-keypad-upside-down
+kmjm-brain-freeze
