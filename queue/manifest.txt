@@ -37,3 +37,4 @@ kmjm-tin-foil
 kmjm-keypad-upside-down
 kmjm-brain-freeze
 kmjm-turkey-sleepy
+kmjm-santa-red-suit
