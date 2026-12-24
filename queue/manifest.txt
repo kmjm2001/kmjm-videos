@@ -39,3 +39,4 @@ kmjm-brain-freeze
 kmjm-turkey-sleepy
 kmjm-santa-red-suit
 kmjm-bluetooth-viking-king
+kmjm-hum-nose-pinched
