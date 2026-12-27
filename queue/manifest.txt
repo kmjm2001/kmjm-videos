@@ -47,3 +47,4 @@ kmjm-hiccups
 kmjm-barcode-beach
 kmjm-pineapple-eats-you
 kmjm-blink-blackout
+kmjm-remote-phone-camera
