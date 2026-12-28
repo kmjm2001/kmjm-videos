@@ -50,3 +50,4 @@ kmjm-blink-blackout
 kmjm-remote-phone-camera
 kmjm-bread-fridge-stale
 kmjm-stomach-growl
+kmjm-lightbulb-cartel
