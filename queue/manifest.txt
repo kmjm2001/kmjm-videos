@@ -52,3 +52,4 @@ kmjm-bread-fridge-stale
 kmjm-stomach-growl
 kmjm-lightbulb-cartel
 kmjm-popcorn-pop
+kmjm-recorded-voice
