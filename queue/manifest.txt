@@ -53,3 +53,4 @@ kmjm-stomach-growl
 kmjm-lightbulb-cartel
 kmjm-popcorn-pop
 kmjm-recorded-voice
+kmjm-usb-plug-flip
